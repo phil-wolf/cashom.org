@@ -213,6 +213,8 @@ export const courses: Course[] = [
     price: CASHOM_PRICE,
     paymentOptions: [
       { label: 'Pay in full', value: `${CASHOM_PRICE} at acceptance` },
+      { label: 'Two payments', value: '$3,100 each' },
+      { label: 'Four payments', value: '$1,600 each' },
     ],
     paymentNote: 'Boulder retreat priced separately — additional cost.',
     format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · January 2027 – January 2028 · Boulder, CO retreat (additional cost) · sessions recorded',

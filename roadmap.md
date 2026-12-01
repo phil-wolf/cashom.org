@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] Update CashoM tuition and mark the Boulder retreat as separately priced across the site
-- [x] CashoM payment plans: pay in full only ($6,000 at acceptance), retreat priced separately
+- [x] CashoM payment plans: pay in full $6,000 at acceptance; two payments $3,100 each; four payments $1,600 each; retreat priced separately
 
 - [ ] Connect Google Search Console (waiting on user to finish the connect card)
 - [x] Keyword research for course pages
