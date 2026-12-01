@@ -43,7 +43,7 @@ const CoursePage = () => {
     {
       title: 'Q4 · Threshold · October 2027 – January 2028',
       description:
-        'Design and run a full experience, assessed against the mastery rubric. Co-lead a public webinar. Two-day training in Las Vegas in December for the Cannabis Hospitality Leadership Summit. Conferral in January.',
+        'Design and run a full experience, assessed against the mastery rubric. Co-lead a public webinar. Two-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit (additional cost). Conferral in January.',
     },
   ];
 
@@ -452,7 +452,7 @@ const CoursePage = () => {
                   <div className="text-ink-brown/75">March 18–21, 2027 — additional cost, not included in tuition</div>
 
                   <div className="font-semibold text-ink-brown">2-day training — Las Vegas</div>
-                  <div className="text-ink-brown/75">December — Cannabis Hospitality Leadership Summit</div>
+                  <div className="text-ink-brown/75">December 2027 — Cannabis Hospitality Leadership Summit — additional cost, not included in tuition</div>
 
                   <div className="font-semibold text-ink-brown">Conferral</div>
                   <div className="text-ink-brown/75">January 2028</div>

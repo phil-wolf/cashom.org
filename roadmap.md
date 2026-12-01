@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] Describe Boulder as 4-day training and add 2-day Las Vegas training in December for the Cannabis Hospitality Leadership Summit
-- [ ] Confirm Las Vegas training year and whether it is included in tuition or separately priced (waiting on user)
+- [x] Las Vegas training confirmed: December 2027, priced separately (additional cost, not included in tuition)
 
 - [x] Update CashoM tuition and mark the Boulder retreat as separately priced across the site
 - [x] CashoM payment plans: pay in full $6,000 at acceptance; two payments $3,100 each; four payments $1,600 each; retreat priced separately

@@ -4,7 +4,7 @@ export const CASHOM_PRICING = { tuition: 6000, retreatIncluded: false };
 export const CASHOM_PRICE = `$${CASHOM_PRICING.tuition.toLocaleString('en-US')}`;
 export const CASHOM_TRAINING = { boulderDays: 4, lasVegasDays: 2 };
 export const CASHOM_BOULDER_TRAINING = `${CASHOM_TRAINING.boulderDays}-day training in Boulder, March 18–21, 2027 — additional cost, not included in tuition`;
-export const CASHOM_VEGAS_TRAINING = `${CASHOM_TRAINING.lasVegasDays}-day training in Las Vegas in December for the Cannabis Hospitality Leadership Summit`;
+export const CASHOM_VEGAS_TRAINING = `${CASHOM_TRAINING.lasVegasDays}-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit — additional cost, not included in tuition`;
 
 export interface PaymentOption {
   label: string;
@@ -220,7 +220,7 @@ export const courses: Course[] = [
       { label: 'Four payments', value: '$1,600 each' },
     ],
     paymentNote: 'Boulder training priced separately — additional cost.',
-    format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · January 2027 – January 2028 · 4-day training in Boulder, CO (additional cost) · 2-day training in Las Vegas in December for the Cannabis Hospitality Leadership Summit · sessions recorded',
+    format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · January 2027 – January 2028 · 4-day training in Boulder, CO (additional cost) · 2-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit (additional cost) · sessions recorded',
     audience:
       'People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people\'s lives.',
     intro:

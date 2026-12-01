@@ -42,6 +42,7 @@ const benefitGroups: BenefitGroup[] = [
       { label: 'Server and Steward courses included', server: false, steward: false, cashom: true },
       { label: 'Full Lens Framework', server: false, steward: false, cashom: true },
       { label: '4-day training in Boulder, March 18–21, 2027 (additional cost; travel and lodging not covered)', server: false, steward: false, cashom: true },
+      { label: '2-day training in Las Vegas, December 2027 (additional cost)', server: false, steward: false, cashom: true },
     ],
   },
   {
