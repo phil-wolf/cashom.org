@@ -220,7 +220,7 @@ export const courses: Course[] = [
       { label: 'Four payments', value: '$1,600 each' },
     ],
     paymentNote: 'Boulder training priced separately — additional cost.',
-    format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · January 2027 – January 2028 · 4-day training in Boulder, CO (additional cost) · 2-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit (additional cost) · sessions recorded',
+    format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · Monthly one-on-one calls with Philip Wolf · January 2027 – January 2028 · 4-day training in Boulder, CO (additional cost) · 2-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit (additional cost) · sessions recorded',
     audience:
       'People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people\'s lives.',
     intro:
