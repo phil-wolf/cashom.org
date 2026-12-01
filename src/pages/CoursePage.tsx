@@ -28,7 +28,7 @@ const CoursePage = () => {
     {
       title: 'Q1 · Craft · January–March 2027',
       description:
-        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with the retreat in Boulder.',
+        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with the retreat in Boulder (additional cost, not included in tuition).',
     },
     {
       title: 'Q2 · Practice · April–June 2027',
@@ -325,7 +325,7 @@ const CoursePage = () => {
                 <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
                   <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">Four days in Boulder</h3>
                   <p className="text-sm text-ink-brown/70 leading-relaxed">
-                    A retreat from March 18–21, 2027. Travel and lodging not included; budget approximately $900–$1,500.
+                    A retreat from March 18–21, 2027 — additional cost, not included in tuition. Travel and lodging also not included; budget approximately $900–$1,500 for travel and lodging.
                   </p>
                 </article>
               </div>
@@ -442,7 +442,7 @@ const CoursePage = () => {
                   <div className="text-ink-brown/75">January 13, 2027</div>
 
                   <div className="font-semibold text-ink-brown">Retreat — Boulder, CO</div>
-                  <div className="text-ink-brown/75">March 18–21, 2027</div>
+                  <div className="text-ink-brown/75">March 18–21, 2027 — additional cost, not included in tuition</div>
 
                   <div className="font-semibold text-ink-brown">MJBizCon gathering</div>
                   <div className="text-ink-brown/75">December 2027</div>

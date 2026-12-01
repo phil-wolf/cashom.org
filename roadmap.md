@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Update CashoM tuition and mark the Boulder retreat as separately priced across the site
+- [ ] Confirm revised CashoM installment amounts (waiting on user; pay-in-full shown meanwhile)
+
 - [ ] Connect Google Search Console (waiting on user to finish the connect card)
 - [x] Keyword research for course pages
 - [x] Server dates -> November 4th and 6th; remove Steward Nov 4-Dec 16 date

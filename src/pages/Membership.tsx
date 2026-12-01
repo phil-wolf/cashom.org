@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import { Fragment } from 'react';
 import { Check, Minus, ArrowRight, ArrowDown } from 'lucide-react';
 import cashomSymbol from '@/assets/cashom-symbol.png.asset.json';
+import { CASHOM_PRICE } from '@/data/courses';
 
 type TierKey = 'server' | 'steward' | 'cashom';
 
@@ -40,7 +41,7 @@ const benefitGroups: BenefitGroup[] = [
       { label: 'Session library', server: true, steward: true, cashom: true },
       { label: 'Server and Steward courses included', server: false, steward: false, cashom: true },
       { label: 'Full Lens Framework', server: false, steward: false, cashom: true },
-      { label: 'Boulder retreat (travel not covered)', server: false, steward: false, cashom: true },
+      { label: 'Boulder retreat, March 18–21, 2027 (additional cost; travel and lodging not covered)', server: false, steward: false, cashom: true },
     ],
   },
   {
@@ -89,7 +90,7 @@ const tiers: Tier[] = [
   {
     key: 'cashom',
     name: 'CashoM',
-    price: '$9,500',
+    price: CASHOM_PRICE,
     description: 'For the few who want to master the craft and teach it.',
   },
 ];
