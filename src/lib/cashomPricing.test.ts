@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CASHOM_PRICING, getCourse } from '../data/courses';
+import { CASHOM_PRICING, CASHOM_TRAINING, getCourse } from '../data/courses';
 
 describe('CashoM pricing', () => {
   it('sets tuition to $6,000', () => {
@@ -17,5 +17,15 @@ describe('CashoM pricing', () => {
       { label: 'Two payments', value: '$3,100 each' },
       { label: 'Four payments', value: '$1,600 each' },
     ]);
+  });
+});
+
+describe('CashoM in-person training', () => {
+  it('has four days of Boulder training', () => {
+    expect(CASHOM_TRAINING.boulderDays).toBe(4);
+  });
+
+  it('has two days of Las Vegas training', () => {
+    expect(CASHOM_TRAINING.lasVegasDays).toBe(2);
   });
 });

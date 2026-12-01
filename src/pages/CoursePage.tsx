@@ -9,7 +9,7 @@ import TierStepper from '@/components/TierStepper';
 import DefinitionBlock from '@/components/DefinitionBlock';
 import CourseCredentialSection from '@/components/CourseCredentialSection';
 import CourseSocialProof from '@/components/CourseSocialProof';
-import { APPLY_URL, courses, getCourse } from '@/data/courses';
+import { APPLY_URL, CASHOM_BOULDER_TRAINING, CASHOM_VEGAS_TRAINING, courses, getCourse } from '@/data/courses';
 
 const CoursePage = () => {
   const { slug } = useParams();
@@ -28,7 +28,7 @@ const CoursePage = () => {
     {
       title: 'Q1 · Craft · January–March 2027',
       description:
-        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with the retreat in Boulder (additional cost, not included in tuition).',
+        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with four-day training in Boulder (additional cost, not included in tuition).',
     },
     {
       title: 'Q2 · Practice · April–June 2027',
@@ -43,7 +43,7 @@ const CoursePage = () => {
     {
       title: 'Q4 · Threshold · October 2027 – January 2028',
       description:
-        'Design and run a full experience, assessed against the mastery rubric. Co-lead a public webinar. Meet the cohort at MJBizCon in December. Conferral in January.',
+        'Design and run a full experience, assessed against the mastery rubric. Co-lead a public webinar. Two-day training in Las Vegas in December for the Cannabis Hospitality Leadership Summit. Conferral in January.',
     },
   ];
 
@@ -307,7 +307,7 @@ const CoursePage = () => {
                 </h2>
               </div>
 
-              <div className="grid md:grid-cols-3 gap-6">
+              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
                   <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">26 live sessions</h3>
                   <p className="text-sm text-ink-brown/70 leading-relaxed">
@@ -323,9 +323,16 @@ const CoursePage = () => {
                 </article>
 
                 <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
-                  <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">Four days in Boulder</h3>
+                  <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">4-day training in Boulder</h3>
                   <p className="text-sm text-ink-brown/70 leading-relaxed">
-                    A retreat from March 18–21, 2027 — additional cost, not included in tuition. Travel and lodging also not included; budget approximately $900–$1,500 for travel and lodging.
+                    {CASHOM_BOULDER_TRAINING}. Travel and lodging also not included; budget approximately $900–$1,500 for travel and lodging.
+                  </p>
+                </article>
+
+                <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
+                  <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">2-day training in Las Vegas</h3>
+                  <p className="text-sm text-ink-brown/70 leading-relaxed">
+                    {CASHOM_VEGAS_TRAINING}.
                   </p>
                 </article>
               </div>
@@ -441,11 +448,11 @@ const CoursePage = () => {
                   <div className="font-semibold text-ink-brown">Program opens</div>
                   <div className="text-ink-brown/75">January 13, 2027</div>
 
-                  <div className="font-semibold text-ink-brown">Retreat — Boulder, CO</div>
+                  <div className="font-semibold text-ink-brown">4-day training — Boulder, CO</div>
                   <div className="text-ink-brown/75">March 18–21, 2027 — additional cost, not included in tuition</div>
 
-                  <div className="font-semibold text-ink-brown">MJBizCon gathering</div>
-                  <div className="text-ink-brown/75">December 2027</div>
+                  <div className="font-semibold text-ink-brown">2-day training — Las Vegas</div>
+                  <div className="text-ink-brown/75">December — Cannabis Hospitality Leadership Summit</div>
 
                   <div className="font-semibold text-ink-brown">Conferral</div>
                   <div className="text-ink-brown/75">January 2028</div>

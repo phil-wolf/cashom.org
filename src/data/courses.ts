@@ -2,6 +2,9 @@ export const APPLY_URL = 'https://forms.gle/1ph4uKp1EtsLsiyr5';
 
 export const CASHOM_PRICING = { tuition: 6000, retreatIncluded: false };
 export const CASHOM_PRICE = `$${CASHOM_PRICING.tuition.toLocaleString('en-US')}`;
+export const CASHOM_TRAINING = { boulderDays: 4, lasVegasDays: 2 };
+export const CASHOM_BOULDER_TRAINING = `${CASHOM_TRAINING.boulderDays}-day training in Boulder, March 18–21, 2027 — additional cost, not included in tuition`;
+export const CASHOM_VEGAS_TRAINING = `${CASHOM_TRAINING.lasVegasDays}-day training in Las Vegas in December for the Cannabis Hospitality Leadership Summit`;
 
 export interface PaymentOption {
   label: string;
@@ -216,8 +219,8 @@ export const courses: Course[] = [
       { label: 'Two payments', value: '$3,100 each' },
       { label: 'Four payments', value: '$1,600 each' },
     ],
-    paymentNote: 'Boulder retreat priced separately — additional cost.',
-    format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · January 2027 – January 2028 · Boulder, CO retreat (additional cost) · sessions recorded',
+    paymentNote: 'Boulder training priced separately — additional cost.',
+    format: '12-month apprenticeship · Classes every other Wednesday, 11am Mountain Time · January 2027 – January 2028 · 4-day training in Boulder, CO (additional cost) · 2-day training in Las Vegas in December for the Cannabis Hospitality Leadership Summit · sessions recorded',
     audience:
       'People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people\'s lives.',
     intro:
@@ -236,15 +239,16 @@ export const courses: Course[] = [
       'The title of CashoM',
       'Twenty-six group sessions across the year, plus monthly one-on-one calls with Philip Wolf',
       'The Certified Server and Certified Steward courses ($947 value), included in the foundation term',
-      'Four days together in Boulder, March 18–21, 2027 — additional cost, not included in tuition',
-      'In-person training at the Cannabis Hospitality Summit during MJBizCon week',
+      CASHOM_BOULDER_TRAINING,
+      CASHOM_VEGAS_TRAINING,
       'Access to the CashoM Community',
     ],
     cardReceive: [
       'The title of CashoM',
       'Twenty-six group sessions plus monthly one-on-one calls with Philip Wolf',
       'The Certified Server and Certified Steward courses ($947 value)',
-      'Four days together in Boulder, March 18–21, 2027 — additional cost, not included in tuition',
+      CASHOM_BOULDER_TRAINING,
+      CASHOM_VEGAS_TRAINING,
       'Access to the CashoM Community',
     ],
     opensUpIntro: 'Available to graduates by invitation:',
@@ -275,7 +279,7 @@ export const courses: Course[] = [
           'One-on-one sessions to build your specific vision — a lounge, an event company, a coaching practice, or a brand.',
       },
       {
-        title: 'The Retreat',
+        title: 'Boulder Training',
         description:
           'An exclusive in-person experience where the cohort practices, teaches, and is assessed together. Priced separately — additional cost, not included in tuition.',
       },
@@ -289,7 +293,7 @@ export const courses: Course[] = [
     ],
     seoTitle: 'CashoM Level 1 — 12-Month Cannabis Apprenticeship',
     seoDescription:
-      `A 12-month cannabis apprenticeship with 12 seats and private coaching with Philip Wolf. Tuition: ${CASHOM_PRICE}. Boulder retreat priced separately.`,
+      `A 12-month cannabis apprenticeship with 12 seats and private coaching with Philip Wolf. Tuition: ${CASHOM_PRICE}. Boulder training priced separately.`,
     ctaLabel: 'Apply now',
   },
 ];
