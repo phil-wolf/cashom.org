@@ -158,7 +158,7 @@ export const cashomFaq: FaqGroup[] = [
         question: 'What can I license?',
         list: [
           'Cultivating Spirits cannabis experiences',
-          // Cannabis Wedding Expo license left out until sign-off.
+          'The Cannabis Wedding Expo in your market',
           'Teaching the Server and Steward courses',
         ],
       },

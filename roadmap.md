@@ -18,7 +18,7 @@
 
 - [x] FAQ accordion on the CashoM page with FAQPage structured data and "Apply for the Initiation" button
 - [x] FAQ Licensing (Beta Program) section shown with a "Lawyer review pending" label
-- [ ] Cannabis Wedding Expo license left out of the FAQ list — waiting on Philip's answer about what to remove for Vanessa
+- [x] Cannabis Wedding Expo license restored in the FAQ list — Philip confirmed nothing should be removed
 - [x] Cohort start is February 10, 2027 — updated on the CashoM page, home card and FAQ
 - [x] CashoM year still ends January 2028 (confirmed)
 - [x] FAQ "Can I teach?" answered as by invitation (confirmed)
