@@ -9,6 +9,8 @@ import TierStepper from '@/components/TierStepper';
 import DefinitionBlock from '@/components/DefinitionBlock';
 import CourseCredentialSection from '@/components/CourseCredentialSection';
 import CourseSocialProof from '@/components/CourseSocialProof';
+import CashomFaq from '@/components/CashomFaq';
+import { cashomFaqJsonLd } from '@/data/cashomFaq';
 import { APPLY_URL, CASHOM_BOULDER_TRAINING, CASHOM_VEGAS_TRAINING, courses, getCourse } from '@/data/courses';
 
 const CoursePage = () => {
@@ -26,7 +28,7 @@ const CoursePage = () => {
         'The Certified Steward of Cannabis and Certified Server of Cannabis courses, both included in tuition — $947 of coursework. Everyone arrives sharing the same vocabulary.',
     },
     {
-      title: 'Q1 · Craft · January–March 2027',
+      title: 'Q1 · Craft · February–March 2027',
       description:
         'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with four-day training in Boulder (additional cost, not included in tuition).',
     },
@@ -66,7 +68,7 @@ const CoursePage = () => {
         title={course.seoTitle}
         description={course.seoDescription}
         path={`/courses/${course.slug}`}
-        jsonLd={jsonLd}
+        jsonLd={course.slug === 'cashom-level-1' ? [jsonLd, cashomFaqJsonLd] : jsonLd}
       />
       <Header />
 
@@ -446,7 +448,7 @@ const CoursePage = () => {
                   <div className="text-ink-brown/75">November 9 – December 18, 2026</div>
 
                   <div className="font-semibold text-ink-brown">Program opens</div>
-                  <div className="text-ink-brown/75">January 13, 2027</div>
+                  <div className="text-ink-brown/75">February 10, 2027</div>
 
                   <div className="font-semibold text-ink-brown">4-day training — Boulder, CO</div>
                   <div className="text-ink-brown/75">March 18–21, 2027 — additional cost, not included in tuition</div>
@@ -462,6 +464,9 @@ const CoursePage = () => {
           </section>
         )}
 
+        {/* FAQ */}
+        {course.slug === 'cashom-level-1' && <CashomFaq />}
+
         {/* CTA */}
         <section className="py-20 bg-ink-brown">
           <div className="container mx-auto px-4 text-center">
@@ -476,7 +481,7 @@ const CoursePage = () => {
               {course.comingSoon
                 ? 'This certification is launching soon. Add your name and we will reach out the moment enrollment opens.'
                 : course.slug === 'cashom-level-1'
-                  ? 'Applications are reviewed as they arrive, and the cohort closes when it\'s full. The year begins January 13, 2027.'
+                  ? 'Applications are reviewed as they arrive, and the cohort closes when it\'s full. The year begins February 10, 2027.'
                   : `Seats are limited. Apply to join the next ${course.title} cohort.`}
             </p>
             <a

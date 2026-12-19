@@ -62,6 +62,7 @@ export default {
 				},
 				'ink-brown': 'hsl(var(--ink-brown))',
 				rust: 'hsl(var(--rust))',
+				'cashom-brown': 'hsl(var(--cashom-brown))',
 
 			},
 			borderRadius: {

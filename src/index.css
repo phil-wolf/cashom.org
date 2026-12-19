@@ -46,6 +46,8 @@
     --parchment-deep: 36 38% 88%;
     --ink-brown: 24 40% 18%;
     --rust: 16 66% 36%;
+    /* #8E4E2F — CashoM FAQ headings and accents */
+    --cashom-brown: 20 50% 37%;
 
   }
 }
