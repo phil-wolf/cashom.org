@@ -31,7 +31,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Do I need cannabis industry experience?',
         answer:
-          'No. The Initiation includes the Server and Steward courses in its foundation term, so everyone starts from the same base. Experience in hospitality, events or wellness will serve you well.',
+          'No. The Initiation requires taking the Server and Steward courses, so everyone starts from the same base. Experience in hospitality, events or wellness will serve you well.',
       },
     ],
   },
