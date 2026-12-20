@@ -26,7 +26,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Who is the Initiation for?',
         answer:
-          "People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people's lives. That includes event producers, chefs, brand marketers, dispensary leaders, coaches and service providers.",
+          "People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people's lives. That includes event producers, chefs, brand marketers, dispensary leaders, coaches, therapists and wellness service providers.",
       },
       {
         question: 'Do I need cannabis industry experience?',
