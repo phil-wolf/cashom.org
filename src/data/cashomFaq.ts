@@ -21,7 +21,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'What is a CashoM?',
         answer:
-          'A CashoM is a master of cannabis hospitality. A CashoM knows what type of high a cultivar will give, can direct it toward a specific pursuit, and can guide that experience for others.',
+          'A CashoM is a Steward and Server of cannabis who has mastered the art of cannabis hospitality. A CashoM knows what type of high a cultivar will give them, can direct it toward a specific pursuit, and can guide that experience for others.',
       },
       {
         question: 'Who is the Initiation for?',
