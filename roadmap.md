@@ -22,3 +22,7 @@
 - [x] Cohort start is February 10, 2027 — updated on the CashoM page, home card and FAQ
 - [x] CashoM year still ends January 2028 (confirmed)
 - [x] FAQ "Can I teach?" answered as by invitation (confirmed)
+
+- [x] FAQ update: new answers, three new Initiation Year questions, classes every other Wednesday at 12pm Mountain Time site-wide
+- [ ] FAQ in-person fee: $1,600 each or for both? (amount held off the page until Philip answers)
+- [ ] Boulder: keep "4-day training, March 18–21" or change to "retreat, March 19–21"? (waiting on Philip)

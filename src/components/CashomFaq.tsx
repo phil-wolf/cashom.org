@@ -39,7 +39,7 @@ const CashomFaq = () => (
                     <AccordionTrigger className="text-left text-base font-sans font-semibold text-ink-brown gap-4 hover:no-underline hover:text-cashom-brown [&>svg]:text-cashom-brown">
                       {item.question}
                     </AccordionTrigger>
-                    <AccordionContent className="text-base text-ink-brown/75 leading-relaxed">
+                    <AccordionContent className="text-base text-ink-brown/75 leading-relaxed space-y-3">
                       {item.answer && <p>{item.answer}</p>}
                       {item.list && (
                         <ul className="list-disc pl-5 space-y-1.5 marker:text-cashom-brown">

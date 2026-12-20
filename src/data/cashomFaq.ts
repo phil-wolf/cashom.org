@@ -51,16 +51,44 @@ export const cashomFaq: FaqGroup[] = [
       },
       {
         question: 'Do I choose a specialization?',
-        answer: 'Yes: culinary, movement, wellness, coaching, retail or events.',
+        answer: "Yes. You'll choose one specialization to focus your practice:",
+        list: [
+          'Culinary: pairing cannabis with food and dining experiences',
+          'Movement: applying the work to yoga, fitness and athletic flow',
+          'Wellness: guiding cannabis in wellness and healing contexts',
+          "Coaching: one-on-one guidance toward a person's goals",
+          'Retail: guiding customers at the dispensary or point of sale',
+          'Events: designing and hosting cannabis experiences and gatherings',
+        ],
       },
       {
         question: 'When does the next cohort start?',
-        answer: 'February 10, 2027.',
+        answer:
+          'The foundation term begins January 13, 2027, and the Initiation year begins February 10, 2027. Seats are capped at twelve, and applications are reviewed as they come in.',
+      },
+      {
+        question: 'How does the foundation term work?',
+        answer:
+          "From January 13, you'll complete the Certified Server and Certified Steward courses. Both are online, so no travel is needed. The Steward course overlaps with the first three weeks of the Initiation year.",
+      },
+      {
+        question: 'How much time should I set aside during the foundation term?',
+        answer: 'About 3.5 hours per week.',
+      },
+      {
+        question: 'When is each part of the year?',
+        list: [
+          'Foundation term: from January 13',
+          'Craft (Q1): February–April',
+          'Practice (Q2): May–July',
+          'The Lens (Q3): August–October',
+          'Threshold (Q4): November–January',
+        ],
       },
       {
         question: 'How often do we meet?',
         answer:
-          'Every other Wednesday at 11am Mountain Time. Classes are live and virtual, and every class is recorded so you can catch up if you miss one.',
+          'Every other Wednesday at 12pm Mountain Time, starting February 10. Classes are live and virtual, and every class is recorded so you can catch up if you miss one.',
       },
       {
         question: 'Will I get one-on-one time with Philip?',
@@ -69,7 +97,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Is there an in-person component?',
         answer:
-          "Yes. There's a 4-day training in Boulder, CO (March 18–21, 2027) and in-person group training in Las Vegas in December. These are not included in tuition. Travel and housing are your responsibility.",
+          "Yes. There's a 4-day training in Boulder, CO (March 18–21, 2027) and in-person group training in Las Vegas in December. The in-person training fee is separate from tuition. It covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event.",
       },
       {
         question: 'How many seats are available?',
@@ -84,7 +112,12 @@ export const cashomFaq: FaqGroup[] = [
     items: [
       {
         question: 'How much does the Initiation cost?',
-        answer: '$6,000. Payment plans are available.',
+        answer: '$6,000. Payment options:',
+        list: [
+          'Pay in full: $6,000 at acceptance',
+          'Two payments over 2 months: $3,100 each',
+          'Four payments over 4 months: $1,600 each',
+        ],
       },
       {
         question: "What if I can't finish my cohort?",
@@ -104,7 +137,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'How is it assessed?',
         answer:
-          'Through practice: blind aroma readings, applying a type of high to a specific pursuit, guiding real guests, and a final live demonstration with Philip.',
+          'Through practice: blind aroma readings, applying a type of high to a specific pursuit, guiding real guests, and a final live demonstration with Philip. The final demonstration takes place online near the end of the year, during Threshold.',
       },
       {
         question: 'Do you teach indica and sativa?',

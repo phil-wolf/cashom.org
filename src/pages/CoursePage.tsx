@@ -445,7 +445,7 @@ const CoursePage = () => {
                   <div className="text-ink-brown/75">Reviewed as they arrive — the cohort closes when it's full</div>
 
                   <div className="font-semibold text-ink-brown">Foundation term</div>
-                  <div className="text-ink-brown/75">November 9 – December 18, 2026</div>
+                  <div className="text-ink-brown/75">Begins January 13, 2027</div>
 
                   <div className="font-semibold text-ink-brown">Program opens</div>
                   <div className="text-ink-brown/75">February 10, 2027</div>
