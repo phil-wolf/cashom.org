@@ -1,6 +1,6 @@
 # Roadmap
 
-- [x] Describe Boulder as 4-day training and add 2-day Las Vegas training in December for the Cannabis Hospitality Leadership Summit
+- [x] Boulder retreat confirmed for March 19–21, 2027; 2-day Las Vegas training remains in December for the Cannabis Hospitality Leadership Summit
 - [x] Las Vegas training confirmed: December 2027, priced separately (additional cost, not included in tuition)
 
 - [x] Update CashoM tuition and mark the Boulder retreat as separately priced across the site
@@ -12,7 +12,6 @@
 - [x] Server dates -> December 2026 (month only); Steward -> January 2027, every Wednesday (month only)
 - [x] Steward course page now shows its class dates (was home-card only)
 - [x] Both Server and Steward say "Classes available December 2026 and January 2027"
-- [ ] CashoM page still shows exact dates (Key dates list, retreat March 18-21, 2027) — month-only too?
 - [ ] Signup page still says THC ServePro launches December 2025
 - [x] Final exam: /final-exam + /admin/exam (admin hello@cashom.org)
 
@@ -24,5 +23,5 @@
 - [x] FAQ "Can I teach?" answered as by invitation (confirmed)
 
 - [x] FAQ update: new answers, three new Initiation Year questions, classes every other Wednesday at 12pm Mountain Time site-wide
-- [ ] FAQ in-person fee: $1,600 each or for both? (amount held off the page until Philip answers)
-- [ ] Boulder: keep "4-day training, March 18–21" or change to "retreat, March 19–21"? (waiting on Philip)
+- [x] FAQ in-person fee confirmed: $1,600 for each event, separate from tuition
+- [x] Boulder updated everywhere to a retreat on March 19–21, 2027

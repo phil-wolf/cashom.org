@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { cashomFaq } from '../data/cashomFaq';
 import {
+  CASHOM_BOULDER_TRAINING,
   CASHOM_PRICING,
   CASHOM_TRAINING,
   CASHOM_VEGAS_TRAINING,
@@ -27,8 +28,9 @@ describe('CashoM pricing', () => {
 });
 
 describe('CashoM in-person training', () => {
-  it('has four days of Boulder training', () => {
-    expect(CASHOM_TRAINING.boulderDays).toBe(4);
+  it('describes Boulder as a retreat on March 19–21, 2027', () => {
+    expect(CASHOM_BOULDER_TRAINING).toContain('Boulder retreat, March 19–21, 2027');
+    expect(CASHOM_BOULDER_TRAINING).not.toContain('4-day');
   });
 
   it('has two days of Las Vegas training', () => {
@@ -58,5 +60,11 @@ describe('CashoM FAQ', () => {
   it('meets every other Wednesday at 12pm Mountain Time', () => {
     expect(find('How often do we meet?')?.answer).toContain('Every other Wednesday at 12pm Mountain Time');
     expect(getCourse('cashom-level-1')?.format).toContain('every other Wednesday, 12pm Mountain Time');
+  });
+
+  it('charges $1,600 for each in-person training event', () => {
+    expect(find('Is there an in-person component?')?.answer).toContain(
+      'The in-person training fee is $1,600 for each event, separate from tuition.',
+    );
   });
 });

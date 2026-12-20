@@ -30,7 +30,7 @@ const CoursePage = () => {
     {
       title: 'Q1 · Craft · February–March 2027',
       description:
-        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with four-day training in Boulder (additional cost, not included in tuition).',
+        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with the Boulder retreat (additional cost, not included in tuition).',
     },
     {
       title: 'Q2 · Practice · April–June 2027',
@@ -325,7 +325,7 @@ const CoursePage = () => {
                 </article>
 
                 <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
-                  <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">4-day training in Boulder</h3>
+                  <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">Boulder retreat</h3>
                   <p className="text-sm text-ink-brown/70 leading-relaxed">
                     {CASHOM_BOULDER_TRAINING}. Travel and lodging also not included; budget approximately $900–$1,500 for travel and lodging.
                   </p>
@@ -450,8 +450,8 @@ const CoursePage = () => {
                   <div className="font-semibold text-ink-brown">Program opens</div>
                   <div className="text-ink-brown/75">February 10, 2027</div>
 
-                  <div className="font-semibold text-ink-brown">4-day training — Boulder, CO</div>
-                  <div className="text-ink-brown/75">March 18–21, 2027 — additional cost, not included in tuition</div>
+                  <div className="font-semibold text-ink-brown">Retreat — Boulder, CO</div>
+                  <div className="text-ink-brown/75">March 19–21, 2027 — additional cost, not included in tuition</div>
 
                   <div className="font-semibold text-ink-brown">2-day training — Las Vegas</div>
                   <div className="text-ink-brown/75">December 2027 — Cannabis Hospitality Leadership Summit — additional cost, not included in tuition</div>

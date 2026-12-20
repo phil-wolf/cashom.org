@@ -97,7 +97,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Is there an in-person component?',
         answer:
-          "Yes. There's a 4-day training in Boulder, CO (March 18–21, 2027) and in-person group training in Las Vegas in December. The in-person training fee is separate from tuition. It covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event.",
+          "Yes. There's a retreat in Boulder, CO (March 19–21, 2027) and in-person group training in Las Vegas in December. The in-person training fee is $1,600 for each event, separate from tuition. It covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event.",
       },
       {
         question: 'How many seats are available?',
