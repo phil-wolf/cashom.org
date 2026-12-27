@@ -62,9 +62,11 @@ describe('CashoM FAQ', () => {
     expect(getCourse('cashom-level-1')?.format).toContain('every other Wednesday, 12pm Mountain Time');
   });
 
-  it('charges $1,600 for each in-person training event', () => {
-    expect(find('Is there an in-person component?')?.answer).toContain(
-      'Each training is $1,600, separate from tuition',
+  it('prices Boulder at $1,200 and Las Vegas at $800, separate from tuition', () => {
+    const answer = find('Is there an in-person component?')?.answer;
+    expect(answer).toContain(
+      'The Boulder retreat is $1,200 and the Las Vegas training is $800, both separate from tuition.',
     );
+    expect(answer).not.toContain('Each training is $1,600');
   });
 });

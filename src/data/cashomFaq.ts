@@ -99,7 +99,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Is there an in-person component?',
         answer:
-          'Yes. There are two in-person trainings: the opening retreat in Boulder, CO (March 19–21, 2027) and group training in Las Vegas (November 28–29, 2027) during MJBizCon week. Attending at least one is required, and we encourage you to attend both. Each training is $1,600, separate from tuition, and covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event. Vegas falls the weekend after Thanksgiving, so we recommend booking travel early.',
+          'Yes. There are two in-person trainings: the opening retreat in Boulder, CO (March 19–21, 2027) and group training in Las Vegas (November 28–29, 2027) during MJBizCon week. Attending at least one is required, and we encourage you to attend both. The Boulder retreat is $1,200 and the Las Vegas training is $800, both separate from tuition. Each covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event. Vegas falls the weekend after Thanksgiving, so we recommend booking travel early.',
       },
       {
         question: 'How many seats are available?',

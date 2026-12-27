@@ -11,7 +11,7 @@ import CourseCredentialSection from '@/components/CourseCredentialSection';
 import CourseSocialProof from '@/components/CourseSocialProof';
 import CashomFaq from '@/components/CashomFaq';
 import { cashomFaqJsonLd } from '@/data/cashomFaq';
-import { APPLY_URL, CASHOM_BOULDER_TRAINING, CASHOM_VEGAS_TRAINING, courses, getCourse } from '@/data/courses';
+import { APPLY_URL, courses, getCourse } from '@/data/courses';
 
 const CoursePage = () => {
   const { slug } = useParams();
@@ -339,17 +339,20 @@ const CoursePage = () => {
                 <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
                   <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">Boulder retreat</h3>
                   <p className="text-sm text-ink-brown/70 leading-relaxed">
-                    {CASHOM_BOULDER_TRAINING}. Travel and lodging also not included; budget approximately $900–$1,500 for travel and lodging.
+                    March 19–21, 2027. $1,200, separate from tuition. Includes all training materials plus lunch and dinner on training days. Travel, lodging and breakfast not included.
                   </p>
                 </article>
 
                 <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
                   <h3 className="text-xl font-serif font-bold text-ink-brown mb-3">2-day training in Las Vegas</h3>
                   <p className="text-sm text-ink-brown/70 leading-relaxed">
-                    {CASHOM_VEGAS_TRAINING}.
+                    November 28–29, 2027, during MJBizCon week. $800, separate from tuition. Includes all training materials plus lunch and dinner on training days. Travel, lodging and breakfast not included.
                   </p>
                 </article>
               </div>
+              <p className="mt-6 text-sm text-ink-brown/70">
+                Attend at least one in-person training. Both are encouraged.
+              </p>
             </div>
           </section>
         )}
