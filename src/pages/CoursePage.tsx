@@ -140,10 +140,12 @@ const CoursePage = () => {
                   )}
 
                   <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
-                    <p className="flex items-center gap-2 text-sm text-ink-brown/70">
-                      <Clock className="w-4 h-4 text-rust" />
-                      {course.format}
-                    </p>
+                    {course.format && (
+                      <p className="flex items-center gap-2 text-sm text-ink-brown/70">
+                        <Clock className="w-4 h-4 text-rust" />
+                        {course.format}
+                      </p>
+                    )}
                     {course.formatSub && (
                       <p className="flex items-center gap-2 text-sm text-ink-brown/70">
                         <CalendarDays className="w-4 h-4 text-rust" />
@@ -161,10 +163,12 @@ const CoursePage = () => {
                   <div className="mb-10">
                     <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
                       <p className="text-3xl font-serif font-bold text-ink-brown">{course.price}</p>
-                      <p className="flex items-center gap-2 text-sm text-ink-brown/70">
-                        <Clock className="w-4 h-4 text-rust" />
-                        {course.format}
-                      </p>
+                      {course.format && (
+                        <p className="flex items-center gap-2 text-sm text-ink-brown/70">
+                          <Clock className="w-4 h-4 text-rust" />
+                          {course.format}
+                        </p>
+                      )}
                       {course.oneOnOne && (
                         <p className="flex items-center gap-2 text-sm text-ink-brown/70 bg-parchment-deep/50 rounded-lg px-3 py-2 border border-ink-brown/10">
                           <CalendarDays className="w-4 h-4 text-rust" />
@@ -188,9 +192,11 @@ const CoursePage = () => {
                     course.slug === 'certified-steward-of-cannabis') &&
                     course.schedule && (
                     <div className="max-w-xl rounded-lg bg-parchment-deep/50 border border-ink-brown/10 p-5 mb-8">
-                      <p className="text-[0.65rem] font-sans font-semibold tracking-[0.2em] uppercase text-rust mb-3">
-                        {course.schedule.label}
-                      </p>
+                      {course.schedule.label && (
+                        <p className="text-[0.65rem] font-sans font-semibold tracking-[0.2em] uppercase text-rust mb-3">
+                          {course.schedule.label}
+                        </p>
+                      )}
                       {course.schedule.details && (
                         <p className="text-sm text-ink-brown/70 leading-snug mb-2">{course.schedule.details}</p>
                       )}

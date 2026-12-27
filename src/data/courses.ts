@@ -12,7 +12,7 @@ export interface PaymentOption {
 }
 
 export interface ScheduleBlock {
-  label: string;
+  label?: string;
   items: string[];
   note?: string;
   details?: string;
@@ -35,7 +35,7 @@ export interface Course {
   schedule?: ScheduleBlock;
   oneOnOne?: string;
   finalProject?: string;
-  format: string;
+  format?: string;
   formatSub?: string;
 
   audience: string;
@@ -133,12 +133,9 @@ export const courses: Course[] = [
     title: 'Certified Steward of Cannabis',
     becomes: 'Certified Steward of Cannabis',
     price: '$798',
-    format: '6 live classes, 105 minutes each',
-    formatSub: 'Two one-on-one coaching calls with Philip',
     oneOnOne: 'Two 30-minute one-on-one sessions to help you build your service',
     finalProject: "Your final project: a cannabis event you design, with Philip's guidance and assessment",
     schedule: {
-      label: 'Upcoming Session',
       details: 'Live and virtual · 6 classes · 75 minutes each, plus 1 one-on-one call · 12pm Mountain Time',
       prerequisite: 'Prerequisite: Certified Server of Cannabis',
       items: [
