@@ -25,7 +25,7 @@ const CoursePage = () => {
     {
       title: 'Foundation Term · February 10 – mid-March 2027',
       description:
-        'The Certified Steward of Cannabis and Certified Server of Cannabis courses, both included in tuition — $947 of coursework. Everyone arrives sharing the same vocabulary.',
+        'The Certified Steward of Cannabis and Certified Server of Cannabis courses, both included in tuition — $748 of coursework. Everyone arrives sharing the same vocabulary.',
     },
     {
       title: 'Q1 · Craft · March–May 2027',

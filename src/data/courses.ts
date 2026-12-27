@@ -132,7 +132,7 @@ export const courses: Course[] = [
     status: 'ENROLLING NOW',
     title: 'Certified Steward of Cannabis',
     becomes: 'Certified Steward of Cannabis',
-    price: '$798',
+    price: '$599',
     oneOnOne: 'Two 30-minute one-on-one sessions to help you build your service',
     finalProject: "Your final project: a cannabis event you design, with Philip's guidance and assessment",
     schedule: {
@@ -250,7 +250,7 @@ export const courses: Course[] = [
     receive: [
       'The title of CashoM',
       'Twenty-six group sessions across the year, plus monthly one-on-one calls with Philip Wolf',
-      'The Certified Server and Certified Steward courses ($947 value), included in the foundation term',
+      'The Certified Server and Certified Steward courses ($748 value), included in the foundation term',
       'Real-life practice through hands-on work for your practicum',
       CASHOM_BOULDER_TRAINING,
       CASHOM_VEGAS_TRAINING,
@@ -259,7 +259,7 @@ export const courses: Course[] = [
     cardReceive: [
       'The title of CashoM',
       'Twenty-six group sessions plus monthly one-on-one calls with Philip Wolf',
-      'The Certified Server and Certified Steward courses ($947 value)',
+      'The Certified Server and Certified Steward courses ($748 value)',
       'Real-life practice through hands-on work for your practicum',
       CASHOM_BOULDER_TRAINING,
       CASHOM_VEGAS_TRAINING,

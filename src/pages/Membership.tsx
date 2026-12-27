@@ -85,7 +85,7 @@ const tiers: Tier[] = [
   {
     key: 'steward',
     name: 'Steward',
-    price: '$798',
+    price: '$599',
     description: 'For professionals ready to guide guests and curate experiences.',
   },
   {

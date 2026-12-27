@@ -14,6 +14,20 @@ describe('CashoM pricing', () => {
     expect(getCourse('cashom-level-1')?.price).toBe('$6,000');
   });
 
+  it('prices the Certified Steward of Cannabis at $599', () => {
+    expect(getCourse('certified-steward-of-cannabis')?.price).toBe('$599');
+  });
+
+  it('values the combined Server and Steward courses at $748', () => {
+    const cashom = getCourse('cashom-level-1');
+    expect(cashom?.receive).toContain(
+      'The Certified Server and Certified Steward courses ($748 value), included in the foundation term',
+    );
+    expect(cashom?.cardReceive).toContain(
+      'The Certified Server and Certified Steward courses ($748 value)',
+    );
+  });
+
   it('charges for the retreat separately from tuition', () => {
     expect(CASHOM_PRICING.retreatIncluded).toBe(false);
   });
