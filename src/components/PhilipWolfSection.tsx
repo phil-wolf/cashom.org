@@ -109,10 +109,13 @@ const PhilipWolfSection = () => {
               A Trusted Pioneer in Cannabis Hospitality
             </h3>
             <p className="text-lg text-foreground/80 leading-relaxed">
-              Recognized by High Times as the pioneer of cannabis hospitality, Philip Wolf founded the first company in the United States to legally offer cannabis pairing dinners. Through curated experiences and immersive events, he has guided over <strong className="text-primary">5,000</strong> consumers in their consumption of cannabis with precision, care, and deep expertise—helping them access elevated, enriching experiences in a safe and intentional setting.
+              Recognized by High Times as the pioneer of cannabis hospitality, Philip Wolf founded the first company in the United States to legally offer cannabis dinners. Through curated experiences and immersive events, he has guided cannabis consumption to over <strong className="text-primary">5,000</strong> consumers with precision, care and deep expertise, helping them reach elevated, enriching experiences in safe and illuminating settings.
             </p>
             <p className="text-foreground/80 leading-relaxed">
-              With over 16 years in the legal cannabis industry, Philip brings unparalleled knowledge in cannabis hospitality, education, and service standards to every certification program he leads. His work has been featured in Time Magazine, NBC and CBS Nightly News, Forbes, and as a writer for Rolling Stone, cementing his role as a trusted authority in the evolving cannabis landscape.
+              With over 17 years in the legal cannabis industry, Philip founded The Cannabis Wedding Expo, which produced 27 shows across seven markets, and THC ServePro, a hospitality certification for serving THC beverages. He also founded and produced the Cannabis Hospitality Leadership Summit, bringing together event producers, service providers and thought leaders shaping the future of the field. He brings deep knowledge of cannabis hospitality, education and service standards to every certification program he leads.
+            </p>
+            <p className="text-foreground/80 leading-relaxed">
+              His work has been featured in the New York Times, Time Magazine, NBC and CBS Nightly News, and Forbes. He is also the former leader of Rolling Stone's Cannabis and Psychedelic Member Group, and he's recognized as a trusted authority in the evolving cannabis landscape.
             </p>
             <Button
               size="lg"
