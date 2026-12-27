@@ -15,6 +15,8 @@ export interface ScheduleBlock {
   label: string;
   items: string[];
   note?: string;
+  details?: string;
+  prerequisite?: string;
 }
 
 
@@ -62,9 +64,13 @@ export const courses: Course[] = [
     price: '$149',
     format: '2 live classes, 105 minutes each',
     schedule: {
-      label: 'Classes available December 2026 and January 2027 (all 1:00-2:45 PM MT)',
-      items: [],
-      note: 'All classes are recorded — if you happen to miss one, the recording is yours to catch up with. 2027 calendar coming soon',
+      label: 'Upcoming Session',
+      details: 'Live and virtual · 2 classes · 105 minutes each · 12pm Mountain Time',
+      items: [
+        'Class 1: Wednesday, February 10, 2027',
+        'Class 2: Friday, February 12, 2027',
+      ],
+      note: 'All classes are recorded, so you can catch up if you miss one.',
     },
 
     audience: 'Hospitality staff, and anyone bringing cannabis into the work they already do',
@@ -132,9 +138,18 @@ export const courses: Course[] = [
     oneOnOne: 'Two 30-minute one-on-one sessions to help you build your service',
     finalProject: "Your final project: a cannabis event you design, with Philip's guidance and assessment",
     schedule: {
-      label: 'Classes available December 2026 and January 2027 — every Wednesday, 1:00-2:45 PM MT',
-      items: [],
-      note: 'All classes are recorded — if you happen to miss one, the recording is yours to catch up with.',
+      label: 'Upcoming Session',
+      details: 'Live and virtual · 6 classes · 75 minutes each, plus 1 one-on-one call · 12pm Mountain Time',
+      prerequisite: 'Prerequisite: Certified Server of Cannabis',
+      items: [
+        'Class 1: Wednesday, February 17, 2027',
+        'Class 2: Friday, February 19, 2027',
+        'Class 3: Wednesday, February 24, 2027',
+        'Class 4: Friday, February 26, 2027',
+        'Class 5: Wednesday, March 3, 2027',
+        'Class 6: Friday, March 5, 2027',
+      ],
+      note: 'All classes are recorded, so you can catch up if you miss one.',
     },
 
     audience:

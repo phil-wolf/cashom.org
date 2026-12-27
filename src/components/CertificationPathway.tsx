@@ -105,6 +105,12 @@ const CertificationPathway = ({
                       <p className="text-[0.6rem] font-sans font-semibold tracking-[0.15em] uppercase text-ink-brown/60 mb-1.5">
                         {tier.schedule.label}
                       </p>
+                      {tier.schedule.details && (
+                        <p className="text-xs text-ink-brown/70 leading-snug mb-1.5">{tier.schedule.details}</p>
+                      )}
+                      {tier.schedule.prerequisite && (
+                        <p className="text-xs text-ink-brown/70 leading-snug mb-1.5">{tier.schedule.prerequisite}</p>
+                      )}
                       {tier.schedule.items.length > 0 && (
                         <ul className="space-y-0.5 mb-1.5">
                           {tier.schedule.items.map((item) => (
