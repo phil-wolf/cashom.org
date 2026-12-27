@@ -4,7 +4,7 @@ export const CASHOM_PRICING = { tuition: 6000, retreatIncluded: false };
 export const CASHOM_PRICE = `$${CASHOM_PRICING.tuition.toLocaleString('en-US')}`;
 export const CASHOM_TRAINING = { lasVegasDays: 2 };
 export const CASHOM_BOULDER_TRAINING = 'Boulder retreat, March 19–21, 2027 — additional cost, not included in tuition';
-export const CASHOM_VEGAS_TRAINING = `${CASHOM_TRAINING.lasVegasDays}-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit — additional cost, not included in tuition`;
+export const CASHOM_VEGAS_TRAINING = `${CASHOM_TRAINING.lasVegasDays}-day training in Las Vegas, November 28–29, 2027, during MJBizCon week — additional cost, not included in tuition`;
 
 export interface PaymentOption {
   label: string;
@@ -220,7 +220,7 @@ export const courses: Course[] = [
       { label: 'Four payments', value: '$1,600 each' },
     ],
     paymentNote: 'Boulder retreat priced separately — additional cost.',
-    format: '12-month apprenticeship · Classes every other Wednesday, 12pm Mountain Time · Monthly one-on-one calls with Philip Wolf · February 2027 – January 2028 · Boulder, CO retreat (additional cost) · 2-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit (additional cost) · sessions recorded',
+    format: '12-month apprenticeship · Foundation term begins February 10, 2027 · Initiation opens with the Boulder, CO retreat, March 19–21, 2027 (additional cost) · Classes every other Wednesday, 12pm Mountain Time, starting March 31, 2027 · Monthly one-on-one calls with Philip Wolf · March 2027 – March 2028 · 2-day training in Las Vegas, November 28–29, 2027, during MJBizCon week (additional cost) · sessions recorded',
     audience:
       'People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people\'s lives.',
     intro:
@@ -251,7 +251,7 @@ export const courses: Course[] = [
       CASHOM_VEGAS_TRAINING,
       'Access to the CashoM Community',
     ],
-    opensUpIntro: 'Available to graduates by invitation:',
+    opensUpIntro: "Available to Initiation students and graduates with Philip's approval:",
     opensUp: [
       'A license to run Cultivating Spirits experiences',
       'A license to run Cannabis Wedding Expo events',

@@ -1,7 +1,6 @@
 # Roadmap
 
-- [x] Boulder retreat confirmed for March 19–21, 2027; 2-day Las Vegas training remains in December for the Cannabis Hospitality Leadership Summit
-- [x] Las Vegas training confirmed: December 2027, priced separately (additional cost, not included in tuition)
+- [x] Boulder opening retreat March 19–21, 2027 (arrive March 18); Las Vegas November 28–29, 2027 during MJBizCon week; each training priced separately
 
 - [x] Update CashoM tuition and mark the Boulder retreat as separately priced across the site
 - [x] CashoM payment plans: pay in full $6,000 at acceptance; two payments $3,100 each; four payments $1,600 each; retreat priced separately
@@ -18,10 +17,9 @@
 - [x] FAQ accordion on the CashoM page with FAQPage structured data and "Apply for the Initiation" button
 - [x] FAQ Licensing (Beta Program) section shown with a "Lawyer review pending" label
 - [x] Cannabis Wedding Expo license restored in the FAQ list — Philip confirmed nothing should be removed
-- [x] Cohort start is February 10, 2027 — updated on the CashoM page, home card and FAQ
-- [x] CashoM year still ends January 2028 (confirmed)
-- [x] FAQ "Can I teach?" answered as by invitation (confirmed)
+- [x] Foundation term February 10 – mid-March 2027; Initiation opens March 19–21; live classes begin March 31; conferral March 2028
+- [x] Teaching and licensing open to Initiation students and graduates with Philip’s approval
 
-- [x] FAQ update: new answers, three new Initiation Year questions, classes every other Wednesday at 12pm Mountain Time site-wide
+- [x] FAQ updated from December 27 brief: founding-cohort and conferral answers; revised schedule, event attendance, teaching and licensing; matching FAQPage data
 - [x] FAQ in-person fee confirmed: $1,600 for each event, separate from tuition
 - [x] Boulder updated everywhere to a retreat on March 19–21, 2027

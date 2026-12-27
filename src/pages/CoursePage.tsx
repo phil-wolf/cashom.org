@@ -23,29 +23,29 @@ const CoursePage = () => {
 
   const arcCards = [
     {
-      title: 'Foundation Term · November–December 2026',
+      title: 'Foundation Term · February 10 – mid-March 2027',
       description:
         'The Certified Steward of Cannabis and Certified Server of Cannabis courses, both included in tuition — $947 of coursework. Everyone arrives sharing the same vocabulary.',
     },
     {
-      title: 'Q1 · Craft · February–March 2027',
+      title: 'Q1 · Craft · March–May 2027',
       description:
-        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter closes with the Boulder retreat (additional cost, not included in tuition).',
+        'Advanced connoisseurship, the tasting protocol, and holding space. Build the palate and the room presence. The quarter opens with the Boulder retreat, March 19–21, 2027 (arrive Thursday, March 18; additional cost, not included in tuition).',
     },
     {
-      title: 'Q2 · Practice · April–June 2027',
+      title: 'Q2 · Practice · June–August 2027',
       description:
         'Establish your own practice. Real guests, real repetitions, documented and brought back to the cohort. Advanced service work: over-consumption, harm reduction, and reading a room.',
     },
     {
-      title: 'Q3 · The Lens · July–September 2027',
+      title: 'Q3 · The Lens · September–November 2027',
       description:
         'The Lens Framework arrives — not as theory, but as the answer to what you have already run into. Applied to guests you already know, inside the domain you are specializing in.',
     },
     {
-      title: 'Q4 · Threshold · October 2027 – January 2028',
+      title: 'Q4 · Threshold · December 2027 – February 2028',
       description:
-        'Design and run a full experience, assessed against the mastery rubric. Co-lead a public webinar. Two-day training in Las Vegas in December 2027 for the Cannabis Hospitality Leadership Summit (additional cost). Conferral in January.',
+        'Design and run a full experience, assessed against the mastery rubric. Co-lead a public webinar. Two-day training in Las Vegas, November 28–29, 2027, during MJBizCon week (additional cost). Conferral in March 2028.',
     },
   ];
 
@@ -445,19 +445,19 @@ const CoursePage = () => {
                   <div className="text-ink-brown/75">Reviewed as they arrive — the cohort closes when it's full</div>
 
                   <div className="font-semibold text-ink-brown">Foundation term</div>
-                  <div className="text-ink-brown/75">Begins January 13, 2027</div>
+                  <div className="text-ink-brown/75">February 10 – mid-March 2027</div>
 
                   <div className="font-semibold text-ink-brown">Program opens</div>
-                  <div className="text-ink-brown/75">February 10, 2027</div>
+                  <div className="text-ink-brown/75">March 19–21, 2027 — opening Boulder retreat; live virtual classes begin March 31, 2027</div>
 
                   <div className="font-semibold text-ink-brown">Retreat — Boulder, CO</div>
-                  <div className="text-ink-brown/75">March 19–21, 2027 — additional cost, not included in tuition</div>
+                  <div className="text-ink-brown/75">March 19–21, 2027 (arrive Thursday, March 18) — additional cost, not included in tuition</div>
 
                   <div className="font-semibold text-ink-brown">2-day training — Las Vegas</div>
-                  <div className="text-ink-brown/75">December 2027 — Cannabis Hospitality Leadership Summit — additional cost, not included in tuition</div>
+                  <div className="text-ink-brown/75">November 28–29, 2027 — during MJBizCon week — additional cost, not included in tuition</div>
 
                   <div className="font-semibold text-ink-brown">Conferral</div>
-                  <div className="text-ink-brown/75">January 2028</div>
+                  <div className="text-ink-brown/75">March 2028</div>
                 </div>
               </div>
             </div>
@@ -481,7 +481,7 @@ const CoursePage = () => {
               {course.comingSoon
                 ? 'This certification is launching soon. Add your name and we will reach out the moment enrollment opens.'
                 : course.slug === 'cashom-level-1'
-                  ? 'Applications are reviewed as they arrive, and the cohort closes when it\'s full. The year begins February 10, 2027.'
+                  ? 'Applications are reviewed as they arrive, and the cohort closes when it\'s full. The foundation term begins February 10, 2027. The Initiation year opens with the Boulder retreat, March 19–21, 2027.'
                   : `Seats are limited. Apply to join the next ${course.title} cohort.`}
             </p>
             <a

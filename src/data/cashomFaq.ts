@@ -64,31 +64,33 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'When does the next cohort start?',
         answer:
-          'The foundation term begins January 13, 2027, and the Initiation year begins February 10, 2027. Seats are capped at twelve, and applications are reviewed as they come in.',
+          'The foundation term begins February 10, 2027. The Initiation year opens with the Boulder retreat, March 19–21, 2027. Seats are capped at twelve, and applications are reviewed as they come in.',
       },
       {
         question: 'How does the foundation term work?',
         answer:
-          "From January 13, you'll complete the Certified Server and Certified Steward courses. Both are online, so no travel is needed. The Steward course overlaps with the first three weeks of the Initiation year.",
+          "From February 10, you'll complete the Certified Server and Certified Steward courses online, before the retreat. No travel is needed.",
       },
       {
         question: 'How much time should I set aside during the foundation term?',
-        answer: 'About 3.5 hours per week.',
+        answer: 'About 3 hours per week.',
       },
       {
         question: 'When is each part of the year?',
         list: [
-          'Foundation term: from January 13',
-          'Craft (Q1): February–April',
-          'Practice (Q2): May–July',
-          'The Lens (Q3): August–October',
-          'Threshold (Q4): November–January',
+          'Foundation term: February 10 – mid-March',
+          'Opening retreat: March 19–21, Boulder, CO (arrive Thursday, March 18)',
+          'Craft (Q1): March–May',
+          'Practice (Q2): June–August',
+          'The Lens (Q3): September–November',
+          'Threshold (Q4): December–February',
+          'Conferral: March 2028',
         ],
       },
       {
         question: 'How often do we meet?',
         answer:
-          'Every other Wednesday at 12pm Mountain Time, starting February 10. Classes are live and virtual, and every class is recorded so you can catch up if you miss one.',
+          'Every other Wednesday at 12pm Mountain Time, starting March 31, 2027. Classes are live and virtual, and every class is recorded so you can catch up if you miss one.',
       },
       {
         question: 'Will I get one-on-one time with Philip?',
@@ -97,12 +99,22 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Is there an in-person component?',
         answer:
-          "Yes. There's a retreat in Boulder, CO (March 19–21, 2027) and in-person group training in Las Vegas in December. The in-person training fee is $1,600 for each event, separate from tuition. It covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event.",
+          'Yes. There are two in-person trainings: the opening retreat in Boulder, CO (March 19–21, 2027) and group training in Las Vegas (November 28–29, 2027) during MJBizCon week. Attending at least one is required, and we encourage you to attend both. Each training is $1,600, separate from tuition, and covers all training materials plus lunch and dinner on training days. Travel, accommodations and breakfast are not included. Fees are due 14 days before each event. Vegas falls the weekend after Thanksgiving, so we recommend booking travel early.',
       },
       {
         question: 'How many seats are available?',
         answer:
           "Twelve. Applications are reviewed as they come in, and the cohort closes when it's full.",
+      },
+      {
+        question: 'Why is this called the founding cohort?',
+        answer:
+          'This is the first cohort of the new CashoM Initiation. Founding members help shape the program through their feedback, and they lock in founding tuition. Tuition will increase for future cohorts.',
+      },
+      {
+        question: 'How is the CashoM designation conferred?',
+        answer:
+          "At the end of the year, you can choose to receive your designation in person at the next cohort's opening retreat in Boulder, or online.",
       },
     ],
   },
@@ -178,7 +190,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Can I teach?',
         answer:
-          'By invitation. CashoM designation holders may be invited to teach and certify others in the Server and Steward courses.',
+          'Yes. Initiation students and graduates can be approved by Philip to teach and certify others in the Server and Steward courses.',
       },
     ],
   },
@@ -198,7 +210,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'Who can apply?',
         answer:
-          'Every license requires a CashoM credential. That keeps quality consistent wherever the brand shows up.',
+          "Licensing is open to CashoM Initiation students and graduates, with Philip's approval. That keeps quality consistent wherever the brand shows up.",
       },
       {
         question: 'What do licensees get?',

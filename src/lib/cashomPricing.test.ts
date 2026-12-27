@@ -37,10 +37,10 @@ describe('CashoM in-person training', () => {
     expect(CASHOM_TRAINING.lasVegasDays).toBe(2);
   });
 
-  it('prices the Las Vegas training separately from tuition, in December 2027', () => {
-    expect(CASHOM_VEGAS_TRAINING).toContain('December 2027');
+  it('prices the Las Vegas training separately from tuition, on November 28–29, 2027', () => {
+    expect(CASHOM_VEGAS_TRAINING).toContain('November 28–29, 2027');
     expect(CASHOM_VEGAS_TRAINING).toContain('additional cost, not included in tuition');
-    expect(getCourse('cashom-level-1')?.format).toContain('2-day training in Las Vegas in December 2027');
+    expect(getCourse('cashom-level-1')?.format).toContain('2-day training in Las Vegas, November 28–29, 2027');
   });
 });
 describe('CashoM FAQ', () => {
@@ -64,7 +64,7 @@ describe('CashoM FAQ', () => {
 
   it('charges $1,600 for each in-person training event', () => {
     expect(find('Is there an in-person component?')?.answer).toContain(
-      'The in-person training fee is $1,600 for each event, separate from tuition.',
+      'Each training is $1,600, separate from tuition',
     );
   });
 });
