@@ -136,7 +136,7 @@ export const courses: Course[] = [
     oneOnOne: 'Two 30-minute one-on-one sessions to help you build your service',
     finalProject: "Your final project: a cannabis event you design, with Philip's guidance and assessment",
     schedule: {
-      details: 'Live and virtual · 6 classes · 75 minutes each, plus 1 one-on-one call · 12pm Mountain Time',
+      details: 'Live and virtual · 6 classes · 75 minutes each, plus 2 one-on-one calls · 12pm Mountain Time',
       prerequisite: 'Prerequisite: Certified Server of Cannabis',
       items: [
         'Class 1: Wednesday, February 17, 2027',
