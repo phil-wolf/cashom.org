@@ -8,7 +8,7 @@ const ScholarshipTeaser = () => (
           CashoM Scholarships
         </h2>
         <p className="text-base md:text-lg text-ink-brown/70 leading-relaxed">
-          Reciprocity is the first thing we teach. We offer scholarships at every level for people harmed by cannabis prohibition and Native People displaced from their homelands.
+          Reciprocity is the first thing we teach. We offer scholarships at every level for people harmed by cannabis prohibition and Native People displaced from their homelands. We're a small organization and these aren't yet where we want them to be. We'll make them stronger as we grow.
         </p>
         <Link
           to="/scholarships"
