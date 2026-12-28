@@ -274,7 +274,7 @@ const CoursePage = () => {
                   of practitioner others trust to steward the cannabis experience.
                 </p>
                 <p className="mt-4 text-lg text-ink-brown/75 leading-relaxed">
-                  Twelve seats a year, by application only.
+                  12 full-tuition seats, plus up to 4 scholarship seats. By application only.
                 </p>
               </div>
             </div>
@@ -489,7 +489,7 @@ const CoursePage = () => {
               {course.comingSoon
                 ? 'Be first in line'
                 : course.slug === 'cashom-level-1'
-                  ? 'Twelve seats. One cohort a year.'
+                  ? '12 full-tuition seats, plus up to 4 scholarship seats. One cohort a year.'
                   : 'Ready to get certified?'}
             </h2>
             <p className="text-parchment/75 max-w-2xl mx-auto mb-8 leading-relaxed">

@@ -64,7 +64,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'When does the next cohort start?',
         answer:
-          'The foundation term begins February 10, 2027. The Initiation year opens with the Boulder retreat, March 19–21, 2027. Seats are capped at twelve, and applications are reviewed as they come in.',
+          'The foundation term begins February 10, 2027. The Initiation year opens with the Boulder retreat, March 19–21, 2027. 12 full-tuition seats, plus up to 4 scholarship seats. Applications are reviewed as they come in.',
       },
       {
         question: 'How does the foundation term work?',
@@ -104,7 +104,7 @@ export const cashomFaq: FaqGroup[] = [
       {
         question: 'How many seats are available?',
         answer:
-          "Twelve. Applications are reviewed as they come in, and the cohort closes when it's full.",
+          "12 full-tuition seats, plus up to 4 scholarship seats. Applications are reviewed as they come in, and the cohort closes when it's full.",
       },
       {
         question: 'Why is this called the founding cohort?',

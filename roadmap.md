@@ -23,3 +23,6 @@
 - [x] FAQ updated from December 27 brief: founding-cohort and conferral answers; revised schedule, event attendance, teaching and licensing; matching FAQPage data
 - [x] FAQ in-person fee confirmed: $1,600 for each event, separate from tuition
 - [x] Boulder updated everywhere to a retreat on March 19–21, 2027
+
+- [x] Add the scholarship section once below the home pathway cards and update Initiation seat counts
+- [ ] Connect the scholarship application button (waiting on Philip’s application link)

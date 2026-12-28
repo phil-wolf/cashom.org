@@ -222,7 +222,7 @@ export const courses: Course[] = [
   {
     slug: 'cashom-level-1',
     tier: 'Tier 3',
-    status: 'COHORT-BASED · TWELVE SEATS · APPLICATIONS OPEN',
+    status: 'COHORT-BASED · 12 full-tuition seats, plus up to 4 scholarship seats. · APPLICATIONS OPEN',
     title: 'CashoM',
     becomes: 'CashoM',
     price: CASHOM_PRICE,
@@ -307,7 +307,7 @@ export const courses: Course[] = [
     ],
     seoTitle: 'CashoM Level 1 — 12-Month Cannabis Apprenticeship',
     seoDescription:
-      `A 12-month cannabis apprenticeship with 12 seats and private coaching with Philip Wolf. Tuition: ${CASHOM_PRICE}. Boulder retreat priced separately.`,
+      `A 12-month cannabis apprenticeship with private coaching with Philip Wolf. 12 full-tuition seats, plus up to 4 scholarship seats. Tuition: ${CASHOM_PRICE}. Boulder retreat priced separately.`,
     ctaLabel: 'Apply now',
   },
 ];

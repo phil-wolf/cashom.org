@@ -3,6 +3,7 @@ import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import BeliefSection from '@/components/BeliefSection';
 import CertificationPathway from '@/components/CertificationPathway';
+import ScholarshipSection from '@/components/ScholarshipSection';
 import CredentialSection from '@/components/CredentialSection';
 import DefinitionBlock from '@/components/DefinitionBlock';
 import SignUpCTA from '@/components/SignUpCTA';
@@ -25,6 +26,7 @@ const Index = () => {
         <Hero />
         <BeliefSection />
         <CertificationPathway />
+        <ScholarshipSection />
         <CredentialSection />
         <DefinitionBlock />
         <PhilipWolfSection />
