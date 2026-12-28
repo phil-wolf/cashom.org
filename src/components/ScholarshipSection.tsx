@@ -31,7 +31,7 @@ const ScholarshipSection = () => (
           Reciprocity is the first thing we teach. Cannabis has given us a great deal, and many people
           have paid a heavy price for it. We also live and work on land that Native People were displaced
           from. These scholarships are one way we give back to people harmed by cannabis prohibition and
-          to Native People displaced from their homelands. We're a small organization and our scholarships
+          to Native People displaced from their original lands. We're a small organization and our scholarships
           aren't yet where we want them to be. We'll make them stronger as we grow.
         </p>
       </div>
