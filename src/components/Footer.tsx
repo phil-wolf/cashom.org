@@ -1,5 +1,6 @@
 
 import { Instagram, Facebook, Twitter, Linkedin } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   return (
@@ -26,6 +27,12 @@ const Footer = () => {
               <Linkedin className="w-6 h-6" />
             </a>
           </div>
+
+          <nav aria-label="Footer navigation" className="flex items-center justify-center">
+            <Link to="/scholarships" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+              Scholarships
+            </Link>
+          </nav>
 
           {/* Copyright */}
           <div className="pt-8 border-t border-border">
