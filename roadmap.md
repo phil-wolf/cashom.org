@@ -25,4 +25,4 @@
 - [x] Boulder updated everywhere to a retreat on March 19–21, 2027
 
 - [x] Add the scholarship section once below the home pathway cards and update Initiation seat counts
-- [ ] Connect the scholarship application button (waiting on Philip’s application link)
+- [x] Connect the scholarship application button to https://forms.gle/efj6Bu4pLWHbyYqB9

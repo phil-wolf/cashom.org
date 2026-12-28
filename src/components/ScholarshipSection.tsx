@@ -36,9 +36,14 @@ const ScholarshipSection = () => (
       </div>
 
       <div className="mt-12 text-center">
-        <button type="button" disabled className="inline-flex items-center justify-center rounded-full bg-rust px-8 py-4 text-base font-sans font-semibold text-white transition-colors hover:bg-rust/90 disabled:opacity-50 disabled:cursor-not-allowed">
+        <a
+          href="https://forms.gle/efj6Bu4pLWHbyYqB9"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center rounded-full bg-rust px-8 py-4 text-base font-sans font-semibold text-white transition-colors hover:bg-rust/90"
+        >
           Apply for a Scholarship
-        </button>
+        </a>
         <p className="mt-4 text-sm text-ink-brown/60">
           Want to sponsor a seat?{' '}
           <a href="#contact" className="text-rust underline hover:no-underline">
