@@ -1,3 +1,25 @@
+import { courses, CASHOM_PRICE } from '@/data/courses';
+
+const priceFor = (slug: string) => courses.find((course) => course.slug === slug)?.price ?? '';
+
+const scholarshipRows = [
+  {
+    program: 'Certified Server of Cannabis',
+    regular: priceFor('certified-server-of-cannabis'),
+    scholarship: '$74.50',
+  },
+  {
+    program: 'Certified Steward of Cannabis',
+    regular: priceFor('certified-steward-of-cannabis'),
+    scholarship: '$299.50',
+  },
+  {
+    program: 'The CashoM Initiation',
+    regular: CASHOM_PRICE,
+    scholarship: '$3,000, $1,500 or full tuition covered',
+  },
+];
+
 const ScholarshipSection = () => (
   <section aria-labelledby="scholarship-heading" className="py-24 bg-parchment border-t border-ink-brown/10">
     <div className="container mx-auto px-4">
@@ -6,33 +28,78 @@ const ScholarshipSection = () => (
           CashoM Scholarships
         </h2>
         <p className="text-lg text-ink-brown/70 leading-relaxed">
-          Reciprocity is the first thing we teach, so we practice it here. We offer scholarships at every level for people harmed by cannabis prohibition and Native People displaced from their homelands. Seats are limited and open as each class or cohort fills.
+          Reciprocity is the first thing we teach. Cannabis has given us a great deal, and many people
+          have paid a heavy price for it. These scholarships are one way we give back to people harmed
+          by cannabis prohibition and to Native People displaced from their homelands.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
-        <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
-          <h3 className="text-2xl font-serif font-bold text-ink-brown mb-4">Server and Steward</h3>
+      <div className="max-w-4xl space-y-10">
+        <div>
+          <h3 className="text-2xl font-serif font-bold text-ink-brown mb-4">What it costs</h3>
+          <div className="overflow-x-auto rounded-2xl border border-ink-brown/10 bg-background shadow-sm">
+            <table className="w-full min-w-[560px] text-sm">
+              <thead>
+                <tr className="border-b border-ink-brown/10">
+                  <th className="text-left font-serif font-bold text-ink-brown p-4 md:p-5 min-w-[210px]">
+                    Program
+                  </th>
+                  <th className="text-left font-serif font-bold text-ink-brown/60 p-4 md:p-5 w-32">
+                    Regular price
+                  </th>
+                  <th className="text-left font-serif font-bold text-ink-brown p-4 md:p-5">
+                    With a scholarship
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {scholarshipRows.map((row) => (
+                  <tr key={row.program} className="border-t border-ink-brown/[0.07] first:border-t-0">
+                    <td className="p-4 md:p-5 text-ink-brown leading-snug">{row.program}</td>
+                    <td className="p-4 md:p-5 text-ink-brown/70 leading-snug">{row.regular}</td>
+                    <td className="p-4 md:p-5 text-ink-brown leading-snug">{row.scholarship}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-ink-brown/50 md:hidden">Swipe to see all columns</p>
+          <p className="mt-4 text-base text-ink-brown/70 leading-relaxed">
+            Initiation recipients pay $100 for the Boulder retreat, which goes toward food. Full-tuition
+            recipients also pay a $300 deposit, returned when they finish. Travel, lodging and the
+            optional Vegas training are not covered.
+          </p>
+        </div>
+
+        <div>
+          <h3 className="text-2xl font-serif font-bold text-ink-brown mb-4">How it works</h3>
           <p className="text-base text-ink-brown/70 leading-relaxed">
-            50% off. All we ask is that you show up and finish. Those who do get first consideration for a scholarship at the next level.
+            We're a small school, and full-price students make these scholarships possible. Right now,
+            one scholarship opens for every three full-price seats sold. In the Initiation, the first
+            covers 75% of tuition, the next two cover 50%, and the fourth covers it all. If you're
+            approved and a seat doesn't open in time, you get first consideration for the next class or
+            cohort.
           </p>
-        </article>
-        <article className="bg-background rounded-2xl border border-ink-brown/10 shadow-sm p-8">
-          <h3 className="text-2xl font-serif font-bold text-ink-brown mb-4">The CashoM Initiation</h3>
+        </div>
+
+        <div>
+          <h3 className="text-2xl font-serif font-bold text-ink-brown mb-4">Where we're headed</h3>
           <p className="text-base text-ink-brown/70 leading-relaxed">
-            Up to four scholarships per cohort, from 50% off to full tuition, added on top of our 12 full-tuition seats. Recipients pay $100 for the Boulder retreat, which goes toward food. Travel, lodging and the optional Vegas training are separate.
+            As our courses grow, our goal is to offer a set number of scholarships from the start, no
+            matter how many seats sell.
           </p>
-          <h4 className="mt-6 mb-3 text-lg font-serif font-semibold text-ink-brown">What we ask in return</h4>
-          <ul className="list-disc pl-5 space-y-2 text-base text-ink-brown/70 leading-relaxed marker:text-rust">
-            <li>Start strong: complete the Server and Steward courses.</li>
-            <li>Show up: attend at least 80% of classes live each quarter, plus one in-person training.</li>
-            <li>Give back: teach one session to your community, or write one article for the CashoM Substack.</li>
-            <li>Finish strong: complete your practice, assignments and final demonstration.</li>
-          </ul>
-          <p className="mt-6 text-base text-ink-brown/70 leading-relaxed">
-            Applications for the founding cohort close January 22, 2027.
+        </div>
+
+        <div>
+          <h3 className="text-2xl font-serif font-bold text-ink-brown mb-4">What we ask in return</h3>
+          <p className="text-base text-ink-brown/70 leading-relaxed">
+            Show up and finish. Initiation recipients also give back by teaching one session to their
+            community or writing one article for the CashoM Substack.
           </p>
-        </article>
+          <p className="mt-4 text-base text-ink-brown/70 leading-relaxed">
+            Applications for the founding Initiation cohort close January 22, 2027.
+          </p>
+        </div>
       </div>
 
       <div className="mt-12 text-center">
