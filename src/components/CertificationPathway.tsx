@@ -96,8 +96,24 @@ const CertificationPathway = ({
                 </div>
 
                 <div className="mt-auto pt-6">
-                  {tier.format && (
-                    <p className="text-xs text-ink-brown/60 mb-1">{tier.format}</p>
+                  {tier.cardDetails ? (
+                    <ul className="mb-3 space-y-1.5">
+                      {tier.cardDetails.map((detail) => (
+                        <li
+                          key={detail.label}
+                          className="text-xs leading-snug text-ink-brown/75"
+                        >
+                          <span className="font-semibold text-ink-brown">
+                            {detail.label}:{' '}
+                          </span>
+                          {detail.text}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    tier.format && (
+                      <p className="text-xs text-ink-brown/60 mb-1">{tier.format}</p>
+                    )
                   )}
                   {tier.formatSub && (
                     <p className="text-xs text-ink-brown/70 leading-snug mb-1">{tier.formatSub}</p>

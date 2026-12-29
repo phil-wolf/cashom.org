@@ -37,6 +37,7 @@ export interface Course {
   finalProject?: string;
   format?: string;
   formatSub?: string;
+  cardDetails?: { label: string; text: string }[];
 
   audience: string;
   intro: string;
@@ -232,6 +233,21 @@ export const courses: Course[] = [
       { label: 'Four payments', value: '$1,600 each' },
     ],
     paymentNote: 'Boulder retreat priced separately — additional cost.',
+    cardDetails: [
+      {
+        label: 'Starts',
+        text: 'February 10, 2027, with the Server and Steward courses (included)',
+      },
+      { label: 'Initiation year', text: 'March 2027 – March 2028' },
+      {
+        label: 'Live online',
+        text: 'Class every other Wednesday at 12pm MT, plus a monthly one-on-one with Philip Wolf. Classes are recorded.',
+      },
+      {
+        label: 'In person',
+        text: 'Boulder, CO, March 19–21, 2027 ($1,200) or Las Vegas, NV, November 28–29, 2027 ($800). Attend at least one; we recommend both. Not included in tuition.',
+      },
+    ],
     format: '12-month apprenticeship · Foundation term begins February 10, 2027 · Initiation opens with the Boulder, CO retreat, March 19–21, 2027 (additional cost) · Classes every other Wednesday, 12pm Mountain Time, starting March 31, 2027 · Monthly one-on-one calls with Philip Wolf · March 2027 – March 2028 · 2-day training in Las Vegas, November 28–29, 2027, during MJBizCon week (additional cost) · sessions recorded',
     audience:
       'People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people\'s lives.',
