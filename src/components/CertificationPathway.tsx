@@ -1,5 +1,6 @@
 import { ChevronRight } from 'lucide-react';
 import CourseLists from './CourseLists';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Link } from 'react-router-dom';
 import { courses } from '@/data/courses';
 
@@ -65,24 +66,33 @@ const CertificationPathway = ({
                     <p className="text-xs text-ink-brown/60">{tier.standardPriceNote}</p>
                   )}
                   {tier.paymentOptions && (
-                    <div className="mt-3 p-3 rounded-lg bg-parchment-deep/50 border border-ink-brown/10">
-                      <p className="text-[0.6rem] font-sans font-semibold tracking-[0.2em] uppercase text-rust mb-2">
-                        Payment options
-                      </p>
-                      <ul className="space-y-1">
-                        {tier.paymentOptions.map((opt) => (
-                          <li key={opt.label} className="text-xs text-ink-brown/80 leading-snug">
-                            <span className="font-semibold text-ink-brown">{opt.label}</span> —{' '}
-                            {opt.value}
-                          </li>
-                        ))}
-                      </ul>
-                      {tier.paymentNote && (
-                        <p className="mt-2 text-[0.65rem] text-ink-brown/60 leading-relaxed">
-                          {tier.paymentNote}
-                        </p>
-                      )}
-                    </div>
+                    <Accordion type="single" collapsible className="mt-3">
+                      <AccordionItem
+                        value="payment-options"
+                        className="rounded-lg bg-parchment-deep/50 border border-ink-brown/10"
+                      >
+                        <AccordionTrigger className="px-3 py-3 text-left text-rust hover:no-underline">
+                          <span className="text-[0.6rem] font-sans font-semibold tracking-[0.2em] uppercase">
+                            Payment options
+                          </span>
+                        </AccordionTrigger>
+                        <AccordionContent className="px-3 pb-3">
+                          <ul className="space-y-1">
+                            {tier.paymentOptions.map((opt) => (
+                              <li key={opt.label} className="text-xs text-ink-brown/80 leading-snug">
+                                <span className="font-semibold text-ink-brown">{opt.label}</span> —{' '}
+                                {opt.value}
+                              </li>
+                            ))}
+                          </ul>
+                          {tier.paymentNote && (
+                            <p className="mt-2 text-[0.65rem] text-ink-brown/60 leading-relaxed">
+                              {tier.paymentNote}
+                            </p>
+                          )}
+                        </AccordionContent>
+                      </AccordionItem>
+                    </Accordion>
                   )}
                 </div>
 
