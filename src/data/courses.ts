@@ -24,6 +24,7 @@ export interface Course {
   slug: string;
   tier: string;
   status: string;
+  cardStatus?: string;
   comingSoon?: boolean;
   title: string;
   becomes: string;
@@ -257,6 +258,7 @@ export const courses: Course[] = [
     slug: 'cashom-level-1',
     tier: 'Tier 3',
     status: 'COHORT-BASED · 12 full-tuition seats, plus up to 4 scholarship seats. · APPLICATIONS OPEN',
+    cardStatus: 'A Master of Cannabis Hospitality - Enrolling Now',
     title: 'CashoM',
     becomes: 'CashoM',
     price: CASHOM_PRICE,

@@ -46,7 +46,7 @@ const CertificationPathway = ({
                       : 'bg-rust/10 text-rust'
                   }`}
                 >
-                  {tier.status}
+                  {tier.cardStatus ?? tier.status}
                 </span>
 
                 <h3 className="mt-5 text-2xl font-serif font-bold text-ink-brown leading-snug">
@@ -64,41 +64,42 @@ const CertificationPathway = ({
                   {tier.standardPriceNote && (
                     <p className="text-xs text-ink-brown/60">{tier.standardPriceNote}</p>
                   )}
-                  {tier.paymentOptions && (
-                    <Accordion type="single" collapsible className="mt-3">
-                      <AccordionItem
-                        value="payment-options"
-                        className="rounded-lg bg-parchment-deep/50 border border-ink-brown/10"
-                      >
-                        <AccordionTrigger className="px-3 py-3 text-left text-rust hover:no-underline">
-                          <span className="text-[0.6rem] font-sans font-semibold tracking-[0.2em] uppercase">
-                            Payment options
-                          </span>
-                        </AccordionTrigger>
-                        <AccordionContent className="px-3 pb-3">
-                          <ul className="space-y-1">
-                            {tier.paymentOptions.map((opt) => (
-                              <li key={opt.label} className="text-xs text-ink-brown/80 leading-snug">
-                                <span className="font-semibold text-ink-brown">{opt.label}</span> —{' '}
-                                {opt.value}
-                              </li>
-                            ))}
-                          </ul>
-                          {tier.cardPaymentNote && (
-                            <p className="mt-2 text-[0.65rem] text-ink-brown/60 leading-relaxed">
-                              {tier.cardPaymentNote}
-                            </p>
-                          )}
-                        </AccordionContent>
-                      </AccordionItem>
-                    </Accordion>
-                  )}
                 </div>
 
                 <p className="mt-4 text-sm text-ink-brown/70 leading-relaxed">
                   <span className="font-semibold text-ink-brown">For: </span>
                   {tier.audience}
                 </p>
+
+                {tier.paymentOptions && (
+                  <Accordion type="single" collapsible className="mt-3">
+                    <AccordionItem
+                      value="payment-options"
+                      className="rounded-lg bg-parchment-deep/50 border border-ink-brown/10"
+                    >
+                      <AccordionTrigger className="px-3 py-3 text-left text-rust hover:no-underline">
+                        <span className="text-[0.6rem] font-sans font-semibold tracking-[0.2em] uppercase">
+                          Payment options
+                        </span>
+                      </AccordionTrigger>
+                      <AccordionContent className="px-3 pb-3">
+                        <ul className="space-y-1">
+                          {tier.paymentOptions.map((opt) => (
+                            <li key={opt.label} className="text-xs text-ink-brown/80 leading-snug">
+                              <span className="font-semibold text-ink-brown">{opt.label}</span> —{' '}
+                              {opt.value}
+                            </li>
+                          ))}
+                        </ul>
+                        {tier.cardPaymentNote && (
+                          <p className="mt-2 text-[0.65rem] text-ink-brown/60 leading-relaxed">
+                            {tier.cardPaymentNote}
+                          </p>
+                        )}
+                      </AccordionContent>
+                    </AccordionItem>
+                  </Accordion>
+                )}
 
                 <div className="mt-6 border-t border-ink-brown/10 pt-5">
                   <CourseLists course={tier} card />
