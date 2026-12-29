@@ -12,6 +12,7 @@ import Team from "./pages/Team";
 import Signup from "./pages/Signup";
 import Membership from "./pages/Membership";
 import Scholarships from "./pages/Scholarships";
+import Reciprocity from "./pages/Reciprocity";
 import FinalExam from "./pages/FinalExam";
 import AdminExam from "./pages/admin/AdminExam";
 
@@ -47,6 +48,7 @@ const App = () => (
           <Route path="/signup" element={<Signup />} />
           <Route path="/membership" element={<Membership />} />
           <Route path="/scholarships" element={<Scholarships />} />
+          <Route path="/reciprocity" element={<Reciprocity />} />
           <Route path="/final-exam" element={<FinalExam />} />
           <Route path="/admin/exam" element={<AdminExam />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add /reciprocity with the supplied copy, page title and description, and footer link; check desktop and mobile
+
 - [x] Boulder opening retreat March 19–21, 2027 (arrive March 18); Las Vegas November 28–29, 2027 during MJBizCon week; each training priced separately
 
 - [x] Update CashoM tuition and mark the Boulder retreat as separately priced across the site

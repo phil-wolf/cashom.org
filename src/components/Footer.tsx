@@ -28,9 +28,12 @@ const Footer = () => {
             </a>
           </div>
 
-          <nav aria-label="Footer navigation" className="flex items-center justify-center">
+          <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
             <Link to="/scholarships" className="text-sm text-muted-foreground hover:text-primary transition-colors">
               Scholarships
+            </Link>
+            <Link to="/reciprocity" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+              Reciprocity
             </Link>
           </nav>
 
