@@ -2,7 +2,7 @@ import { ChevronRight } from 'lucide-react';
 import CourseLists from './CourseLists';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Link } from 'react-router-dom';
-import { courses } from '@/data/courses';
+import { APPLY_URL, courses } from '@/data/courses';
 
 interface CertificationPathwayProps {
   eyebrow?: string;
@@ -168,6 +168,14 @@ const CertificationPathway = ({
                   >
                     {tier.comingSoon ? 'Coming soon — see details' : 'View course details'}
                   </Link>
+                  <a
+                    href={APPLY_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 inline-flex w-full items-center justify-center rounded-full bg-rust text-white font-sans text-sm font-semibold px-5 py-3 hover:bg-rust/90 transition-colors"
+                  >
+                    {tier.ctaLabel}
+                  </a>
                 </div>
               </article>
 
