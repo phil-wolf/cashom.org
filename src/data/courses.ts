@@ -32,6 +32,7 @@ export interface Course {
   standardPriceNote?: string;
   paymentOptions?: PaymentOption[];
   paymentNote?: string;
+  cardPaymentNote?: string;
   schedule?: ScheduleBlock;
   oneOnOne?: string;
   finalProject?: string;
@@ -73,6 +74,20 @@ export const courses: Course[] = [
       ],
       note: 'All classes are recorded, so you can catch up if you miss one.',
     },
+    cardDetails: [
+      {
+        label: 'Next session',
+        text: 'February 10 and 12, 2027 (Wednesday and Friday)',
+      },
+      {
+        label: 'Format',
+        text: '2 live online classes, 105 minutes each, 12pm MT',
+      },
+      {
+        label: 'Recordings',
+        text: 'All classes are recorded, so you can catch up if you miss one.',
+      },
+    ],
 
     audience: 'Hospitality staff, and anyone bringing cannabis into the work they already do',
     intro:
@@ -149,6 +164,24 @@ export const courses: Course[] = [
       ],
       note: 'All classes are recorded, so you can catch up if you miss one.',
     },
+    cardDetails: [
+      {
+        label: 'Prerequisite',
+        text: 'Certified Server of Cannabis',
+      },
+      {
+        label: 'Next session',
+        text: 'February 17 – March 5, 2027 (Wednesdays and Fridays)',
+      },
+      {
+        label: 'Format',
+        text: '6 live online classes, 75 minutes each, 12pm MT, plus 2 one-on-one calls',
+      },
+      {
+        label: 'Recordings',
+        text: 'All classes are recorded, so you can catch up if you miss one.',
+      },
+    ],
 
     audience:
       'Professionals ready to guide guests, curate events, add cannabis to an existing service, or lead a retail team',
@@ -233,6 +266,7 @@ export const courses: Course[] = [
       { label: 'Four payments', value: '$1,600 each' },
     ],
     paymentNote: 'Boulder retreat priced separately — additional cost.',
+    cardPaymentNote: 'In-person training is priced separately. See details below.',
     cardDetails: [
       {
         label: 'Starts',
