@@ -148,7 +148,7 @@ export const courses: Course[] = [
     slug: 'certified-steward-of-cannabis',
     tier: 'Tier 2',
     status: 'ENROLLING NOW',
-    cardStatus: 'Most stop here',
+    cardStatus: 'Where most people finish',
     title: 'Certified Steward of Cannabis',
     becomes: 'Certified Steward of Cannabis',
     price: '$599',
