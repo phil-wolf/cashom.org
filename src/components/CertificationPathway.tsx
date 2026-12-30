@@ -68,8 +68,28 @@ const CertificationPathway = ({
 
                 <p className="mt-4 text-sm text-ink-brown/70 leading-relaxed">
                   <span className="font-semibold text-ink-brown">For: </span>
-                  {tier.audience}
+                  {(tier.cardAudience ?? [tier.audience]).map((line, idx) => (
+                    <span key={line}>
+                      {idx > 0 && <br />}
+                      {line}
+                    </span>
+                  ))}
                 </p>
+
+                <div className="mt-6 border-t border-ink-brown/10 pt-5">
+                  <CourseLists course={tier} card />
+                </div>
+
+                {tier.cardDetails && (
+                  <ul className="mt-5 space-y-1.5">
+                    {tier.cardDetails.map((detail) => (
+                      <li key={detail.label} className="text-xs leading-snug text-ink-brown">
+                        <span className="font-semibold">{detail.label}: </span>
+                        {detail.text}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 {tier.paymentOptions && (
                   <Accordion type="single" collapsible className="mt-3">
@@ -99,21 +119,6 @@ const CertificationPathway = ({
                       </AccordionContent>
                     </AccordionItem>
                   </Accordion>
-                )}
-
-                <div className="mt-6 border-t border-ink-brown/10 pt-5">
-                  <CourseLists course={tier} card />
-                </div>
-
-                {tier.cardDetails && (
-                  <ul className="mt-5 flex-1 space-y-1.5">
-                    {tier.cardDetails.map((detail) => (
-                      <li key={detail.label} className="text-xs leading-snug text-ink-brown">
-                        <span className="font-semibold">{detail.label}: </span>
-                        {detail.text}
-                      </li>
-                    ))}
-                  </ul>
                 )}
 
                 <div className="mt-auto pt-6">

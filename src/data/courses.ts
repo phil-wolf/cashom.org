@@ -40,6 +40,7 @@ export interface Course {
   format?: string;
   formatSub?: string;
   cardDetails?: { label: string; text: string }[];
+  cardAudience?: string[];
 
   audience: string;
   intro: string;
@@ -287,6 +288,10 @@ export const courses: Course[] = [
       },
     ],
     format: '12-month apprenticeship · Foundation term begins February 10, 2027 · Initiation opens with the Boulder, CO retreat, March 19–21, 2027 (additional cost) · Classes every other Wednesday, 12pm Mountain Time, starting March 31, 2027 · Monthly one-on-one calls with Philip Wolf · March 2027 – March 2028 · 2-day training in Las Vegas, November 28–29, 2027, during MJBizCon week (additional cost) · sessions recorded',
+    cardAudience: [
+      'People who want to master the art of cannabis hospitality,',
+      'serve cannabis in a way that optimizes lives.',
+    ],
     audience:
       'People who want to master the art of cannabis hospitality, and those who want to serve cannabis in a way that optimizes people\'s lives.',
     intro:
