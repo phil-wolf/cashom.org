@@ -324,11 +324,9 @@ export const courses: Course[] = [
       'Access to training retreats in Boulder and Las Vegas (attend at least one, billed separately)',
       'Access to the CashoM Community',
     ],
-    opensUpIntro: "Available to Initiation students and graduates with Philip's approval:",
+    opensUpIntro: "Available to Initiation students and graduates with Philip's approval (beta program):",
     opensUp: [
-      'A license to run Cultivating Spirits experiences',
-      'A license to run Cannabis Wedding Expo events',
-      'Teaching rights — lead sessions and certify at the tiers below',
+      'One license — teach CashoM courses, host Cultivating Spirits dinners, or produce The Cannabis Wedding Expo in your market',
     ],
     curriculum: [
       {
