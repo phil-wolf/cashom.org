@@ -320,6 +320,7 @@ export const courses: Course[] = [
       'Twenty-six group sessions plus monthly one-on-one calls with Philip Wolf',
       'The Certified Server and Certified Steward courses ($748 value)',
       'Real-life practice through hands-on work for your practicum',
+      "Eligibility to apply for one license, with Philip's approval (beta program): teach CashoM courses, host Cultivating Spirits dinners, or produce The Cannabis Wedding Expo in your market",
       'Access to training retreats in Boulder and Las Vegas (attend at least one, billed separately)',
       'Access to the CashoM Community',
     ],
